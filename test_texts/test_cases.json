@@ -1,0 +1,54 @@
+{
+  "test_cases": [
+    {
+      "id": "tech_sentence",
+      "category": "技術文（英語+漢字+カタカナ混合）",
+      "variants": {
+        "original": "Claude CodeのAPIを使って、脆弱性診断のワークフローを自動化できます。",
+        "all_katakana_replace": "クロードコードのエーピーアイを使って、ぜいじゃくせい診断のワークフローを自動化できます。",
+        "all_hiragana_replace": "くろーどこーどのえーぴーあいを使って、ぜいじゃくせい診断のわーくふろーを自動化できます。",
+        "spot_katakana": "クロードコードのエーピーアイを使って、脆弱性診断のワークフローを自動化できます。"
+      }
+    },
+    {
+      "id": "ai_news",
+      "category": "AIニュース文（固有名詞多数）",
+      "variants": {
+        "original": "AnthropicがClaude 4.5をリリースし、OpenAIのGPT-4oとGoogleのGemini 2.0に対抗しています。",
+        "all_katakana_replace": "アンソロピックがクロード4.5をリリースし、オープンエーアイのジーピーティーフォーオーとグーグルのジェミナイ2.0に対抗しています。",
+        "all_hiragana_replace": "あんそろぴっくがくろーど4.5をりりーすし、おーぷんえーあいのじーぴーてぃーふぉーおーとぐーぐるのじぇみない2.0に対抗しています。",
+        "spot_katakana": "アンソロピックがクロード4.5をリリースし、オープンエーアイのジーピーティーフォーオーとグーグルのジェミナイ2.0に対抗しています。"
+      }
+    },
+    {
+      "id": "difficult_kanji",
+      "category": "日本語難読語を含む技術文",
+      "variants": {
+        "original": "冪等性を担保した疎結合アーキテクチャで、脆弱性のリスクを軽減します。",
+        "spot_hiragana": "べきとうせいを担保したそけつごうアーキテクチャで、ぜいじゃくせいのリスクを軽減します。",
+        "all_hiragana": "べきとうせいをたんぽしたそけつごうあーきてくちゃで、ぜいじゃくせいのりすくをけいげんします。",
+        "all_katakana": "ベキトウセイをタンポしたソケツゴウアーキテクチャで、ゼイジャクセイのリスクをケイゲンします。"
+      }
+    },
+    {
+      "id": "version_numbers",
+      "category": "バージョン番号・数値表現",
+      "variants": {
+        "original": "v2.1.3で100万トークンに対応し、推論速度が2.5倍になりました。",
+        "katakana_expand": "バージョン2.1.3で100万トークンに対応し、推論速度が2.5倍になりました。",
+        "full_katakana_expand": "バージョンにーてんいちてんさんでひゃくまんトークンに対応し、推論速度がにーてんごばいになりました。",
+        "full_hiragana_expand": "ばーじょんにーてんいちてんさんでひゃくまんとーくんに対応し、すいろんそくどがにーてんごばいになりました。"
+      }
+    },
+    {
+      "id": "mixed_english",
+      "category": "英単語が地の文に混在",
+      "variants": {
+        "original": "deployが完了したらSlackのchannelに通知し、GitHub Actionsでtestを実行します。",
+        "katakana_replace": "デプロイが完了したらスラックのチャンネルに通知し、ギットハブアクションズでテストを実行します。",
+        "hiragana_replace": "でぷろいが完了したらすらっくのちゃんねるに通知し、ぎっとはぶあくしょんずでてすとを実行します。",
+        "english_keep": "deployが完了したらSlackのchannelに通知し、GitHub Actionsでtestを実行します。"
+      }
+    }
+  ]
+}
